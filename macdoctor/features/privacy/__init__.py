@@ -1,0 +1,2 @@
+"""Privacy feature for MacDoctor"""
+
